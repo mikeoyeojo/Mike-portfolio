@@ -1,3 +1,29 @@
 {
-  "testimonials": []
+  "testimonials": [
+    {
+      "name": "Onyesom Joy",
+      "role": "Cusorcart ",
+      "quote": "Working with Michael was genuinely a great experience. As a graphic designer, his creativity really stood out. His designs were always neat, and well thought out. What I found particularly impressive was his ability to take an idea, even when it was just something we were casually thinking about or trying to figure out, and bring it to life in a way that sometimes turned out even better than we had imagined."
+    },
+    {
+      "name": "Olawunmi Akande",
+      "role": "Nexgen Energy and Allied Services ltd (Operation Manager)",
+      "quote": "Michael is a great team player, very intelligent and has a lot of creative, innovative ideas. He delivers on time and does a good job always."
+    },
+    {
+      "name": "Odekanmi Oluwadamilare Ayomide",
+      "role": "Dretech Energy Systems (MD)",
+      "quote": "If excellence and professional deliverables were a person, it would be Michael. I have consistently given him projects, and he always delivers beyond expectations, paying close attention to detail and requirements. Three years later, his professional work still stands out. I recommend him for brands that desire to stand out!!!"
+    },
+    {
+      "name": "Beulah Samuel ",
+      "role": "Bellz Media (Founder)",
+      "quote": "Excellent delivery and great service "
+    },
+    {
+      "name": "Ade-Ojo Benjamin ",
+      "role": "Abjo Surveys & Properties (MD)",
+      "quote": "Excellent and professional "
+    }
+  ]
 }
